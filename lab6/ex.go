@@ -1,3 +1,5 @@
+// FloodSet pentru consens in prezenta a cel mult s defecte de tip crash, pe un graf orientat tare conex
+
 package main
 
 import (
